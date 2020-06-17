@@ -1,4 +1,4 @@
-<img src="https://github.com/jojo58fr/ccsrch-adv/dev/doc/images/overview/PT%20hero%20image.png"/>
+<img src="https://github.com/jojo58fr/ccsrch-adv/tree/DEV/doc/images/overview/PT%20hero%20image.png"/>
 
 Welcome to the ccsrch-adv wiki!
 
