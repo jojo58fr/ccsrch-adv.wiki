@@ -4,6 +4,10 @@ Welcome to the ccsrch-adv wiki!
 
 What is ccsrch-adv / ccsrch-advance ?
 
+CCSRCH-ADV or CCSRCH-ADVANCE is a cross-platform tool for searching filesystems for credit card information. It's a fork from adamcaudill/ccsrch with lots of improvements.
+This tool can be used to desensitize credit card numbers (PANs) in log follow-ups or any document that needs to be desensitized for exploitation to unauthorized persons.
+The interface is intended to be simple to allow an automation of this tool in a workflow process or CI.
+
 # Helpful overviews
 * -a Limit to ascii files
 * -e / -j Include modify access & create times
