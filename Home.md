@@ -2,19 +2,10 @@ Welcome to the ccsrch-adv wiki!
 
 # Helpful overviews
 * -a Limit to ascii files
-* -b
-* -e
-* -f
-* -i
-* -j
-* -t
-* -T
-* -c
-* -s
-* -l
-* -n
-* -m
-* -w
-* -x
-* -X
-* -h
+* -e / -j Include modify access & create times
+* -i Ignore credit card numbers in this list
+* -t / -T check patterns (two formats)
+* -n Exclude extensions files
+* -m Mask PAN number
+* -w Check card wrapped across lines
+* -x / -X Replace PAN by a special format or using asterisks (*)
