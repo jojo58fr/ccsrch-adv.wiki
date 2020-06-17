@@ -9,3 +9,8 @@ Welcome to the ccsrch-adv wiki!
 * -m Mask PAN number
 * -w Check card wrapped across lines
 * -x / -X Replace PAN by a special format or using asterisks (*)
+
+# Development wiki & System knowledge
+* Setting up a Windows environment with VS Code
+* Setting up a Linux environment
+* Dev docs
