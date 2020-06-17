@@ -1,4 +1,7 @@
+<img src="./doc/images/overview/PT%20hero%20image.png"/>
 Welcome to the ccsrch-adv wiki!
+
+What is ccsrch-adv / ccsrch-advance ?
 
 # Helpful overviews
 * -a Limit to ascii files
