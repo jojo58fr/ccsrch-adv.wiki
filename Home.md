@@ -11,6 +11,6 @@ Welcome to the ccsrch-adv wiki!
 * -x / -X Replace PAN by a special format or using asterisks (*)
 
 # Development wiki & System knowledge
-* Setting up a Windows environment with VS Code
+* [Setting up a Windows environment with VS Code](https://github.com/jojo58fr/ccsrch-adv/wiki/Setting-up-a-Windows-environment-with-VS-Code)
 * Setting up a Linux environment
 * Dev docs
